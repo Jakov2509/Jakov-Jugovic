@@ -1,0 +1,6 @@
+{
+  "name": "Vila Kameni Dvor",
+  "description": "Autentična kamena kuća za odmor u srcu Istre s grijanim bazenom, privatnim wellnessom i pogledom na motovunske maslinike.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
